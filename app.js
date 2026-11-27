@@ -379,6 +379,7 @@ function buildMain() {
       item('👨‍🏫', 'O‘qituvchilar bazasi', () => openTeacherManager(chosen => { if (chosen) { teacher.value = chosen; S.teacher = chosen; saveUserSettings(S.school, S.teacher); refreshTeacherSelect(); } })),
       item('👨‍🎓', 'O‘quvchilar bazasi', () => openStudentManager()),
       item('👩‍🏫', 'O‘qituvchining choraklik va yillik hisobot', () => openTeacherReport()),
+      item('✅', 'Test varaqlarini tekshirish', () => openTestCheck()),
       item('🏫', 'Metodbirlashma hisoboti', () => openComingSoon('Metodbirlashma hisoboti')),
       item('📖', 'Qo‘llanma', () => openGuide()),
       installBtn,

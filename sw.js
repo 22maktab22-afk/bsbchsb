@@ -1,8 +1,8 @@
 /* Oflayn ishlash uchun: barcha fayllar birinchi ochilishda keshlanadi.
    Yangi versiya chiqarilganda VERSION ni o'zgartiring. */
-const VERSION = 'bsb-chsb-v4.8.8';
+const VERSION = 'bsb-chsb-v4.8.9';
 const FILES = [
-  './', 'index.html', 'style.css', 'app.js', 'core.js', 'geo.js', 'auth.js', 'xls.js', 'reports.js', 'guide.js', 'game.js', 'qrscan.js', 'teacher.js', 
+  './', 'index.html', 'style.css', 'app.js', 'core.js', 'geo.js', 'auth.js', 'xls.js', 'reports.js', 'guide.js', 'game.js', 'qrscan.js', 'teacher.js', 'testcheck.js',
   'jspdf.umd.min.js', 'jspdf.plugin.autotable.min.js', 'pdfgen.js',
   'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png',

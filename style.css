@@ -913,3 +913,14 @@ html[data-mode="dark"] .datebar select.dsel { background: #fff; color: #111827; 
 
 .sc-snap{flex:1 1 100%;padding:10px 14px}
 .sc-ctl{flex-wrap:wrap}
+
+/* ---- Test tekshirish ---- */
+.tc-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; }
+.tc-top .inp { width: 70px; }
+.tc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.tc-q { display: flex; align-items: center; gap: 6px; }
+.tc-q span { min-width: 22px; font-weight: 700; }
+.tc-q select { padding: 4px; min-width: 0; }
+.tc-ans { font-family: ui-monospace, monospace; letter-spacing: .15em; text-transform: uppercase; min-width: 160px; }
+.tc-prev { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.tc-tbl td { white-space: nowrap; }
