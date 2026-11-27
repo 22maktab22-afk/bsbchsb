@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BSB / ÇSB baholaş dasturi</title>
+<meta name="theme-color" content="#1E3A8A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BSB-CHSB">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>
+/* mavzu va tungi rejim: sahifa chizilishidan oldin qo'llanadi (miltillashsiz) */
+(function(){try{var t=JSON.parse(localStorage.getItem('bsb.theme')||'null')||{},r=document.documentElement,m=t.mode||'light';
+if(m==='auto')m=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+r.setAttribute('data-theme',t.theme||'blue');r.setAttribute('data-mode',m);}catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="jspdf.umd.min.js"></script>
+<script src="jspdf.plugin.autotable.min.js"></script>
+<script src="pdfgen.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<noscript>Dastur ishlashi uchun JavaScript yoqilgan bo‘lishi kerak.</noscript>
+<script src="core.js"></script>
+<script src="geo.js"></script>
+<script src="auth.js"></script>
+<script src="xls.js"></script>
+<script src="reports.js"></script>
+<script src="guide.js"></script>
+<script src="game.js"></script>
+<script src="qrscan.js"></script>
+<script src="teacher.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
